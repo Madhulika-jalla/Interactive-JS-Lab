@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Interactive-JS-Lab</title>
+    </head>
+    <body>
+        <header>
+            <h2>JS_Lab</h2>
+            <div class="navbar">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">JS variables and scope</a></li>
+                    <li><a href="">JS Functions</a></li>
+                    <li><a href="">JS Events</a></li>
+                    <li><a href="">JS Event triggers</a></li>
+                    <li><a href="">JS popup Boxes</a></li>
+                    <li><a href="">Food menu and cart</a></li>
+                </ul>
+            </div>
+        </header>
+        <main>
+            <section class="home">
+                <h1>Interactive-JS-Lab</h1>
+                <p>you can explore the implimentation of JS concepts through the links in navbar</p>
+
+            </section>
+            <section class="var-scope-section">
+                <h1>Variables and Scope in JavaScript</h1>
+                <br>
+
+                <h2>What is Variable?</h2>
+                <p><bold>Variables</bold>are named containers used to store and manipulate data in a
+                JavaScript program.</p>
+                <br>
+                <h4>Example</h4>
+                <pre>
+                    var canteenname = "Campus Canteen" ;  #used to function scoped declarations
+                    let CartItems = 5 ; # used to store temporary calculations and user inputs
+                    const gstRate = 5 ; #used to store fixed config values 
+
+                </pre>
+                
+
+
+                <h2>Types of Scope</h2>
+                <br>
+                <p>Scope determines where a variable can be accessed in a JavaScript
+                program.</p>
+                
+                <h3>Global Scope</h3>
+                <p>A variable declared outside functions and blocks is available throughout its
+                accessible script scope.</p>
+                <h4>Example</h4>
+                <pre>
+                    
+                    const canteenName = "RGUKT Canteen";
+                    function displayCanteen() {
+                        console.log(canteenName);
+                    }
+                </pre>
+                <button>Execute</button>
+
+                <h3>Function Scope</h3>
+                <p>Variables declared using var, let or const inside a function are accessible
+                only within that function.</p>
+                <h4>Example</h4>
+                <pre>
+                    function calculateBill() {
+                    let total = 500;
+                        console.log(total);
+                    }
+                </pre>
+
+                <h3>Block Scope</h3>
+                <p>Variables declared using let and const inside a block {} are accessible
+                only within that block.</p>
+                <h4>Example</h4>
+                <pre>
+                    if (true) {
+                    let discount = 50;
+                    const gst = 5;
+
+                    console.log(discount);
+                    console.log(gst);
+                    }
+                </pre>
+
+                <h3>Lexical Scope</h3>
+                <p>An inner function can access variables declared in its outer function based on
+                where the function is defined.</p>
+                <h4>Example</h4>
+                <pre>
+                    function cart() {
+                        let total = 500;
+
+                        function displayTotal() {
+                            console.log(total);
+                        }
+
+                        displayTotal();
+                    }
+                </pre>
+
+                
+
+            </section>
+        </main>
+    </body>
+</html>

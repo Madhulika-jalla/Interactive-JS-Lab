@@ -1,285 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Interactive-JS-Lab</title>
-        <script src="script.js" defer></script>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <h2>JS_Lab</h2>
-            <div class="navbar">
-                <ul>
-                    <li><a href="">Home</a></li>
-                    <li><a href="">JS variables and scope</a></li>
-                    <li><a href="">JS Functions</a></li>
-                    <li><a href="">JS Events</a></li>
-                    <li><a href="">JS Event triggers</a></li>
-                    <li><a href="">JS popup Boxes</a></li>
-                    <li><a href="">Food menu and cart</a></li>
-                </ul>
-            </div>
-        </header>
-        <main>
-            <section class="home">
-                <h1>Interactive-JS-Lab</h1>
-                <p>you can explore the implimentation of JS concepts through the links in navbar</p>
-
-            </section>
-            <section class="var-scope-section">
-                <h1>Variables and Scope in JavaScript</h1>
-                <br>
-
-                <h2>What is Variable?</h2>
-                <p><bold>Variables</bold>are named containers used to store and manipulate data in a
-                JavaScript program.</p>
-                <br>
-                <h4>Example</h4>
-                <pre>
-                    var canteenname = "RGUKT Canteen" ;  #used to function scoped declarations
-                    let quantity = 5 ; # used to store temporary calculations and user inputs
-                    const gstRate = 5 ; #used to store fixed config values 
-
-                </pre>
-                
-
-
-                <h2>Types of Scope</h2>
-                <br>
-                <p>Scope determines where a variable can be accessed in a JavaScript
-                program.</p>
-                
-                <h3>Global Scope</h3>
-                <p>A variable declared outside functions and blocks is available throughout its
-                accessible script scope.</p>
-                <h4>Example</h4>
-                <pre>
-                    
-                    const canteenName = "RGUKT Canteen";
-                    function displayCanteen() {
-                        console.log(canteenName);
-                    }
-                </pre>
-                
-
-                <h3>Function Scope</h3>
-                <p>Variables declared using var, let or const inside a function are accessible
-                only within that function.</p>
-                <h4>Example</h4>
-                <pre>
-                    function calculateBill() {
-                    let total = 500;
-                        console.log(total);
-                    }
-                </pre>
-
-                <h3>Block Scope</h3>
-                <p>Variables declared using let and const inside a block {} are accessible
-                only within that block.</p>
-                <h4>Example</h4>
-                <pre>
-                    if (true) {
-                    let discount = 50;
-                    const gst = 5;
-
-                    console.log(discount);
-                    console.log(gst);
-                    }
-                </pre>
-
-                <h3>Lexical Scope</h3>
-                <p>An inner function can access variables declared in its outer function based on
-                where the function is defined.</p>
-                <h4>Example</h4>
-                <pre>
-                    function cart() {
-                        let total = 500;
-
-                        function displayTotal() {
-                            console.log(total);
-                        }
-
-                        displayTotal();
-                    }
-                </pre>
-                <button id="scopeBtn">Execute</button>
-
-                
-
-            </section>
-
-            <section class="js-fns">
-                <h1>JavaScript Functions</h1>
-                <p>A function is a reusable block of code designed to perform a particular task.
-                Functions execute when they are called or invoked.</p>
-
-
-                <h2>Function declaration</h2>
-                <p>A function defined using the function keyword followed by a function
-                name</p>
-
-                <pre>
-
-                    Syntax:
-
-                    function calculateTotal(price, quantity) {
-                        return price * quantity;
-                    }
-                    console.log(calculateTotal(100, 2));
-
-                </pre>
-                <button id="fn">execute</button>
-
-                <h2>Function Expression</h2>
-                <p>A function assigned to a variable. It can be named or anonymous.</p>
-
-                <pre>
-
-                    Syntax:
-
-                        const calculateGST = function(amount) {
-                            return amount * 0.05;
-                        };
-                        console.log(calculateGST(500));
-
-                </pre>
-                <button id="fn2">execute</button>
-
-
-                <h2>Arrow Function</h2>
-                <p>A shorter way of writing function expressions using the => syntax.</p>
-
-                <pre>
-
-                    Syntax:
-
-                        const calculateDiscount = (amount) => amount * 0.10;
-                        console.log(calculateDiscount(500));
-
-                </pre>
-                <button id="fn3">execute</button>
-
-                <h2>Anonymous Function</h2>
-                <p>A function without a name, commonly used as a callback or event handler.</p>
-
-                <pre>
-
-                    Syntax:
-
-                        document.getElementById("orderBtn")
-                        .addEventListener("click", function() {
-                            console.log("Order button clicked");
-                        });
-
-                </pre>
-                <button id="fn4">execute</button>
-
-                <h2>Immediately Invoked Function Expression (IIFE)</h2>
-                <p>A function that executes immediately after it is defined.</p>
-
-                <pre>
-
-                    Syntax:
-
-                        (function() {
-                            console.log("Canteen Application Initialized");
-                        })();
-
-                </pre>
-                <button id="fn5">execute</button>
-
-
-
-                <h2>Parameters & return</h2>
-                <p>A function that executes immediately after it is defined.</p>
-
-                <pre>
-
-                    Syntax:
-
-                        function welcome() {
-                            console.log("Welcome!");
-                        }
-
-                        function bill(price, qty) {
-                            return price * qty;
-                        }
-
-                </pre>
-                <button id="fn6">execute</button>
-
-
-
-
-
-
-            </section>
-
-            <section class="js-events">
-            <h1>JavaScript Events</h1>
-            <p>Events are actions or occurrences detected by the browser, such as mouse
-            clicks, keyboard input, form submission and changes in HTML elements.</p>
-
-           <h3>Mouse events</h3>
-           <button id="mouse_event">Test mouse event</button>
-           <div class="mouse-event-area" id="area">
-            <p>hover here</p>
-
-           </div>
-
-           <h2>Keyboard Events</h2>
-           <form>
-                <input type="text" id="box">
-           </form>
-
-           <h2>Form events</h2>
-           <form>
-            <input type="text" id="name" >
-            <br>
-
-            <select id="drop-down">
-                <option>breakfast</option>
-                <option>lunch</option>
-                <option>dinner</option>
-                <option>specials</option>
-            </select>
-           </form>
-
-
-            </section>
-
-            <secction class="event-triggers">
-                <h2>Event triggers & Handling</h2>
-                <p>Event handling connects an event to a function. Events can also be triggered programmatically.</p>
-                <article class="concept-card">
-                    <h3>Inline event handling</h3>
-                    <p>Handler is written in an HTML event attribute.</p>
-                    <pre><code>&lt;button onclick="inlineMessage()"&gt;&lt;/button&gt;</code></pre>
-                    <button class="btn btn-outline" id="inlineDemo" onclick="inlineMessage()">Run inline handler</button>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JS-LAB</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>JS_LAB</h1>
+        <nav class="navbar">
+            <ul class="navlist">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#variables">Variables</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#triggers">Event Triggers</a></li>
+                <li><a href="#popups">Popup Boxes</a></li>
+                <li><a href="#canteen">Food Menu & Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home" id="home">
+            <h2>Interactive JavaScript Lab</h2>
+            <h1>Campus Canteen Ordering System</h1>
+            <p>Explore JavaScript concepts through simple examples and a working food ordering system.</p>
+            <a class="home-link" href="#canteen">Explore Food Menu</a>
+        </section>
+
+        <section class="var-scope-section" id="variables">
+            <h1>1. JavaScript Variables and Scope</h1>
+            <p>Variables are named containers used to store and manipulate data in a JavaScript program.</p>
+            <div class="concept-grid">
+                <article class="scope-cards">
+                    <h3>Variable Declarations</h3>
+                    <pre><code>var foodItem = "Biryani";
+let quantity = 2;
+const gstRate = 5;</code></pre>
+                    <p><b>var:</b> can be reassigned and redeclared.</p>
+                    <p><b>let:</b> can be reassigned, but not redeclared in the same scope.</p>
+                    <p><b>const:</b> cannot be reassigned.</p>
                 </article>
+                <article class="scope-cards">
+                    <h3>Global Scope</h3>
+                    <p>A variable declared outside functions and blocks can be accessed throughout its script.</p>
+                    <pre><code>const canteenName = "RGUKT Canteen";
 
+function displayCanteen() {
+    console.log(canteenName);
+}</code></pre>
+                </article>
+                <article class="scope-cards">
+                    <h3>Function Scope</h3>
+                    <p>A variable declared inside a function can be used inside that function.</p>
+                    <pre><code>function calculateBill() {
+    let total = 500;
+    console.log(total);
+}</code></pre>
+                </article>
+                <article class="scope-cards">
+                    <h3>Block Scope</h3>
+                    <p>Variables declared with let and const inside a block are available only in that block.</p>
+                    <pre><code>if (true) {
+    let discount = 50;
+    const gst = 5;
+    console.log(discount, gst);
+}</code></pre>
+                </article>
+                <article class="scope-cards">
+                    <h3>Lexical Scope</h3>
+                    <p>An inner function can access variables from its outer function.</p>
+                    <pre><code>function cart() {
+    let total = 500;
+
+    function displayTotal() {
+        console.log(total);
+    }
+    displayTotal();
+}</code></pre>
+                </article>
+            </div>
+            <button id="scopeBtn">Explore Variable Scope</button>
+        </section>
+
+        <section class="js-fns" id="functions">
+            <h1>2. JavaScript Functions</h1>
+            <p>A function is a reusable block of code designed to perform a particular task.</p>
+            <div class="concept-grid">
                 <article class="concept-card">
-                    <h3>DOM event property</h3>
-                    <p>Assign a function to an element's event property.</p><pre><code>button.onclick = function() { console.log("Order clicked");};</code></pre>
-                    <button class="btn btn-outline" id="domPropertyBtn">Run DOM property</button>
+                    <h3>Function Declaration</h3>
+                    <p>A named function created using the function keyword.</p>
+                    <pre><code>function calculateTotal(price, quantity) {
+    return price * quantity;
+}</code></pre>
+                    <button id="fn">Execute Function Declaration</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Function Expression</h3>
+                    <p>A function stored inside a variable.</p>
+                    <pre><code>const calculateGST = function(amount) {
+    return amount * 0.05;
+};</code></pre>
+                    <button id="fn2">Execute Function Expression</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Arrow Function</h3>
+                    <p>A shorter way of writing a function expression.</p>
+                    <pre><code>const calculateDiscount = (amount) => {
+    return amount * 0.10;
+};</code></pre>
+                    <button id="fn3">Execute Arrow Function</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Anonymous Function</h3>
+                    <p>A function without a name, often used as an event callback.</p>
+                    <pre><code>button.addEventListener("click", function() {
+    console.log("Button clicked");
+});</code></pre>
+                    <button id="fn4">Execute Anonymous Function</button>
+                </article>
+                <article class="concept-card">
+                    <h3>IIFE</h3>
+                    <p>An Immediately Invoked Function Expression runs as soon as it is defined.</p>
+                    <pre><code>(function() {
+    console.log("Application initialized");
+})();</code></pre>
+                    <button id="fn5">Execute IIFE</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Parameters and Return Values</h3>
+                    <p>Functions can accept values and return a result, or simply perform an action.</p>
+                    <pre><code>function welcome() {
+    console.log("Welcome!");
+}
+
+function bill(price, quantity) {
+    return price * quantity;
+}</code></pre>
+                    <button id="fn6">Test Parameters and Return</button>
+                </article>
+            </div>
+            <div class="output-box">
+                <h3>Function Output</h3>
+                <pre id="functionOutput">Click any function button to see its result here.</pre>
+            </div>
+        </section>
+
+        <section class="js-events" id="events">
+            <h1>3. JavaScript Events</h1>
+            <p>Events are actions detected by the browser, such as mouse clicks, keyboard input and form changes.</p>
+            <div class="concept-grid">
+                <article class="concept-card">
+                    <h3>Mouse Events</h3>
+                    <p>Click, double-click, mouseover, mouseout, mousedown and mouseup.</p>
+                    <button id="mouse_event">Test Mouse Events</button>
+                    <div class="mouse-event-area" id="area">Move your mouse here</div>
+                </article>
+                <article class="concept-card">
+                    <h3>Keyboard Events</h3>
+                    <p>Type in the box to detect keydown and keyup events.</p>
+                    <input type="text" id="keyboardBox" placeholder="Type something here">
+                    <p id="keyOutput">The pressed key will appear here.</p>
+                </article>
+                <article class="concept-card">
+                    <h3>Form Events</h3>
+                    <p>Try focusing on the name field, changing the meal and entering a name.</p>
+                    <form id="eventForm">
+                        <label for="eventName">Your name</label>
+                        <input type="text" id="eventName" placeholder="Enter your name">
+                        <label for="mealSelect">Select meal</label>
+                        <select id="mealSelect">
+                            <option>Breakfast</option>
+                            <option>Lunch</option>
+                            <option>Dinner</option>
+                            <option>Specials</option>
+                        </select>
+                    </form>
+                    <p id="formOutput">Form event messages appear here.</p>
+                </article>
+            </div>
+            <div class="output-box">
+                <h3>Event Output</h3>
+                <pre id="eventOutput">Try the mouse, keyboard and form examples.</pre>
+            </div>
+        </section>
+
+        <section class="event-triggers" id="triggers">
+            <h1>4. JavaScript Event Triggers and Handling</h1>
+            <p>Event handling connects an event to a function. JavaScript can also trigger events programmatically.</p>
+            <div class="concept-grid">
+                <article class="concept-card">
+                    <h3>Inline Event Handling</h3>
+                    <p>The event handler is written directly inside the HTML element.</p>
+                    <pre><code>&lt;button onclick="inlineMessage()"&gt;</code></pre>
+                    <button id="inlineDemo" onclick="inlineMessage()">Run Inline Handler</button>
+                </article>
+                <article class="concept-card">
+                    <h3>DOM Event Property</h3>
+                    <p>A function is assigned to an element's onclick property.</p>
+                    <pre><code>button.onclick = function() {
+    console.log("Clicked");
+};</code></pre>
+                    <button id="domPropertyBtn">Run DOM Property</button>
                 </article>
                 <article class="concept-card">
                     <h3>addEventListener()</h3>
-                    <p>Attaches an event handler without changing HTML attributes.</p>
+                    <p>Attaches an event handler to an element.</p>
                     <pre><code>button.addEventListener("click", handler);</code></pre>
-                    <button class="btn btn-outline" id="listenerBtn">Run event listener</button>
+                    <button id="listenerBtn">Run Event Listener</button>
                 </article>
-
                 <article class="concept-card">
                     <h3>removeEventListener()</h3>
-                    <p>Removes a previously registered event handler.</p><pre><code>button.removeEventListener("click", handler);</code></pre>
-                    <button class="btn btn-outline" id="removeListenerBtn">Remove / test listener</button>
+                    <p>Removes an event handler that was previously added.</p>
+                    <pre><code>button.removeEventListener("click", handler);</code></pre>
+                    <button id="removeListenerBtn">Remove / Test Listener</button>
                 </article>
-                    
-            </secction>
-            
-        </main>
-    </body>
+                <article class="concept-card">
+                    <h3>click() and dispatchEvent()</h3>
+                    <p>One button can automatically click another button. An event can also be dispatched using JavaScript.</p>
+                    <button id="realAddBtn">Add Juice to Cart</button>
+                    <button id="autoAddBtn">Auto Add Juice</button>
+                    <button id="dispatchBtn">Dispatch Cart Event</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Custom Event</h3>
+                    <p>A custom event can send information when an order is placed.</p>
+                    <button id="customEventBtn">Generate Custom Event</button>
+                </article>
+            </div>
+            <div class="output-box">
+                <h3>Event Trigger Output</h3>
+                <pre id="triggerOutput">Click a button to test event handling.</pre>
+            </div>
+        </section>
+
+        <section class="popup-section" id="popups">
+            <h1>5. JavaScript Popup Boxes</h1>
+            <p>Popup boxes display messages, ask for confirmation or collect simple input.</p>
+            <div class="concept-grid">
+                <article class="concept-card">
+                    <h3>Alert Box</h3>
+                    <p>Displays a message with an OK button.</p>
+                    <button id="alertBtn">Show Alert</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Confirm Box</h3>
+                    <p>Displays OK and Cancel buttons and returns true or false.</p>
+                    <button id="confirmBtn">Confirm Order</button>
+                </article>
+                <article class="concept-card">
+                    <h3>Prompt Box</h3>
+                    <p>Asks the user to enter a name and returns the entered text.</p>
+                    <button id="promptBtn">Enter Customer Name</button>
+                    <p id="customerOutput">Customer name will appear here.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="canteen-section" id="canteen">
+            <h1>6. Food Menu and Shopping Cart</h1>
+            <p>Select food items, change quantities and calculate your bill.</p>
+            <div class="menu-tools">
+                <input type="text" id="foodSearch" placeholder="Search food items">
+                <p>Use the search box to filter the menu.</p>
+            </div>
+            <div class="menu-grid" id="foodMenu">
+                <article class="food-card" data-name="Veg Fried Rice">
+                    <h3>Veg Fried Rice</h3><p>₹80</p>
+                    <button class="add-food" data-name="Veg Fried Rice">Add to Cart</button>
+                </article>
+                <article class="food-card" data-name="Chicken Biryani">
+                    <h3>Chicken Biryani</h3><p>₹150</p>
+                    <button class="add-food" data-name="Chicken Biryani">Add to Cart</button>
+                </article>
+                <article class="food-card" data-name="Masala Dosa">
+                    <h3>Masala Dosa</h3><p>₹60</p>
+                    <button class="add-food" data-name="Masala Dosa">Add to Cart</button>
+                </article>
+                <article class="food-card" data-name="Sandwich">
+                    <h3>Sandwich</h3><p>₹50</p>
+                    <button class="add-food" data-name="Sandwich">Add to Cart</button>
+                </article>
+                <article class="food-card" data-name="Fresh Juice">
+                    <h3>Fresh Juice</h3><p>₹40</p>
+                    <button class="add-food" data-name="Fresh Juice" id="juiceAddButton">Add to Cart</button>
+                </article>
+            </div>
+
+            <div class="cart-area" id="cart">
+                <h2>Your Shopping Cart</h2>
+                <div id="cartItems">
+                    <p>Your cart is empty.</p>
+                </div>
+                <div class="bill">
+                    <p>Subtotal: ₹<span id="subtotal">0</span></p>
+                    <p>Discount (10%): ₹<span id="discount">0</span></p>
+                    <p>GST (5%): ₹<span id="gst">0</span></p>
+                    <h2>Final Total: ₹<span id="finalTotal">0</span></h2>
+                </div>
+                <button id="placeOrderBtn">Place Order</button>
+                <p id="orderOutput">Your order status will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Interactive JavaScript Lab | Campus Canteen Ordering System</p>
+    </footer>
+</body>
 </html>

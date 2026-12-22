@@ -238,7 +238,7 @@
            <form>
             <input type="text" id="name" >
             <br>
-            
+
             <select id="drop-down">
                 <option>breakfast</option>
                 <option>lunch</option>
@@ -249,6 +249,36 @@
 
 
             </section>
+
+            <secction class="event-triggers">
+                <h2>Event triggers & Handling</h2>
+                <p>Event handling connects an event to a function. Events can also be triggered programmatically.</p>
+                <article class="concept-card">
+                    <h3>Inline event handling</h3>
+                    <p>Handler is written in an HTML event attribute.</p>
+                    <pre><code>&lt;button onclick="inlineMessage()"&gt;&lt;/button&gt;</code></pre>
+                    <button class="btn btn-outline" id="inlineDemo" onclick="inlineMessage()">Run inline handler</button>
+                </article>
+
+                <article class="concept-card">
+                    <h3>DOM event property</h3>
+                    <p>Assign a function to an element's event property.</p><pre><code>button.onclick = function() { console.log("Order clicked");};</code></pre>
+                    <button class="btn btn-outline" id="domPropertyBtn">Run DOM property</button>
+                </article>
+                <article class="concept-card">
+                    <h3>addEventListener()</h3>
+                    <p>Attaches an event handler without changing HTML attributes.</p>
+                    <pre><code>button.addEventListener("click", handler);</code></pre>
+                    <button class="btn btn-outline" id="listenerBtn">Run event listener</button>
+                </article>
+
+                <article class="concept-card">
+                    <h3>removeEventListener()</h3>
+                    <p>Removes a previously registered event handler.</p><pre><code>button.removeEventListener("click", handler);</code></pre>
+                    <button class="btn btn-outline" id="removeListenerBtn">Remove / test listener</button>
+                </article>
+                    
+            </secction>
             
         </main>
     </body>

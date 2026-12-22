@@ -197,3 +197,7 @@ input_area.addEventListener("keydown",function(){
 input_area.addEventListener("keyup",function(){
     console.log("keyboard is released")
 });
+
+//form events
+
+const form_events=document.getElementById("")

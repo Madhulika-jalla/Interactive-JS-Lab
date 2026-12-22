@@ -77,7 +77,7 @@ scopeBtn.addEventListener("click", function () {
 const fnbtn=document.getElementById("fn")
 
 fnbtn.addEventListener("click", function () {
-    console.clear();
+    
 
     function calculateTotal(price, quantity) {
         console.log(price * quantity);
@@ -90,7 +90,7 @@ fnbtn.addEventListener("click", function () {
 const fnbtn2=document.getElementById("fn2")
 
 fnbtn2.addEventListener("click", function () {
-    console.clear();
+    
 
     const calculateGST = function(amount) {
         return amount * 0.05;
@@ -101,7 +101,7 @@ fnbtn2.addEventListener("click", function () {
 const fnbtn3=document.getElementById("fn3")
 
 fnbtn3.addEventListener("click", function () {
-    console.clear();
+    
 
     const calculateDiscount = (amount) => amount * 0.10;
     console.log(calculateDiscount(500));
@@ -110,7 +110,7 @@ fnbtn3.addEventListener("click", function () {
 const fnbtn4=document.getElementById("fn4")
 
 fnbtn4.addEventListener("click", function () {
-    console.clear();
+    
 
     document.getElementById("orderBtn").addEventListener("click", function() {
         console.log("Order button clicked");
@@ -121,9 +121,79 @@ fnbtn4.addEventListener("click", function () {
 const fnbtn5=document.getElementById("fn5")
 
 fnbtn5.addEventListener("click", function () {
-    console.clear();
+    
 
     (function() {
         console.log("Canteen Application Initialized");
     })();
+});
+
+const fnbtn6=document.getElementById("fn6")
+
+fnbtn5.addEventListener("click", function () {
+    
+
+    function welcome() {
+        console.log("Welcome!");
+    }
+
+    function bill(price, qty) {
+        return price * qty;
+    }
+});
+
+//mouse events
+const Mouse_Event=document.getElementById("mouse_event")
+
+Mouse_Event.addEventListener("click", function () {
+    
+
+    console.log("button is clicked");
+});
+
+Mouse_Event.addEventListener("dblclick", function () {
+    
+
+    console.log("button is double-clicked");
+});
+//area
+const Area_btn=document.getElementById("area")
+
+Area_btn.addEventListener("mouseover" , function(){
+    
+
+    console.log("the pointer entered area");
+
+});
+
+Area_btn.addEventListener("mouseout" , function(){
+    
+
+    console.log("the pointer leaved area");
+
+});
+
+Area_btn.addEventListener("mousedown" , function(){
+    
+
+    console.log("mouse button  is pressed");
+
+});
+
+Area_btn.addEventListener("mouseup" , function(){
+    
+
+    console.log("mouse button  is released");
+
+});
+
+//
+
+const input_area=document.getElementById("box")
+
+input_area.addEventListener("keydown",function(){
+    console.log("keyboard is begin pressed")
+});
+input_area.addEventListener("keyup",function(){
+    console.log("keyboard is released")
 });

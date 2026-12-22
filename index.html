@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <title>Interactive-JS-Lab</title>
         <script src="script.js" defer></script>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <header>
@@ -113,7 +114,84 @@
                 <h1>JavaScript Functions</h1>
                 <p>A function is a reusable block of code designed to perform a particular task.
                 Functions execute when they are called or invoked.</p>
-                
+
+
+                <h2>Function declaration</h2>
+                <p>A function defined using the function keyword followed by a function
+                name</p>
+
+                <pre>
+
+                    Syntax:
+
+                    function calculateTotal(price, quantity) {
+                        return price * quantity;
+                    }
+                    console.log(calculateTotal(100, 2));
+
+                </pre>
+                <button id="fn">execute</button>
+
+                <h2>Function Expression</h2>
+                <p>A function assigned to a variable. It can be named or anonymous.</p>
+
+                <pre>
+
+                    Syntax:
+
+                        const calculateGST = function(amount) {
+                            return amount * 0.05;
+                        };
+                        console.log(calculateGST(500));
+
+                </pre>
+                <button id="fn2">execute</button>
+
+
+                <h2>Arrow Function</h2>
+                <p>A shorter way of writing function expressions using the => syntax.</p>
+
+                <pre>
+
+                    Syntax:
+
+                        const calculateDiscount = (amount) => amount * 0.10;
+                        console.log(calculateDiscount(500));
+
+                </pre>
+                <button id="fn3">execute</button>
+
+                <h2>Anonymous Function</h2>
+                <p>A function without a name, commonly used as a callback or event handler.</p>
+
+                <pre>
+
+                    Syntax:
+
+                        document.getElementById("orderBtn")
+                        .addEventListener("click", function() {
+                            console.log("Order button clicked");
+                        });
+
+                </pre>
+                <button id="fn4">execute</button>
+
+                <h2>Immediately Invoked Function Expression (IIFE)</h2>
+                <p>A function that executes immediately after it is defined.</p>
+
+                <pre>
+
+                    Syntax:
+
+                        (function() {
+                            console.log("Canteen Application Initialized");
+                        })();
+
+                </pre>
+                <button id="fn5">execute</button>
+
+
+
 
 
             </section>

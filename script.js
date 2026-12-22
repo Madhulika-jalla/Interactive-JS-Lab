@@ -72,3 +72,58 @@ scopeBtn.addEventListener("click", function () {
 
     console.log("---- DEMONSTRATION COMPLETE ----");
 });
+
+
+const fnbtn=document.getElementById("fn")
+
+fnbtn.addEventListener("click", function () {
+    console.clear();
+
+    function calculateTotal(price, quantity) {
+        console.log(price * quantity);
+    }
+    console.log("Total price:");
+    calculateTotal(100, 2);
+});
+
+
+const fnbtn2=document.getElementById("fn2")
+
+fnbtn2.addEventListener("click", function () {
+    console.clear();
+
+    const calculateGST = function(amount) {
+        return amount * 0.05;
+    };
+    console.log("gstRate:",calculateGST(500));
+});
+
+const fnbtn3=document.getElementById("fn3")
+
+fnbtn3.addEventListener("click", function () {
+    console.clear();
+
+    const calculateDiscount = (amount) => amount * 0.10;
+    console.log(calculateDiscount(500));
+});
+
+const fnbtn4=document.getElementById("fn4")
+
+fnbtn4.addEventListener("click", function () {
+    console.clear();
+
+    document.getElementById("orderBtn").addEventListener("click", function() {
+        console.log("Order button clicked");
+    });
+});
+
+
+const fnbtn5=document.getElementById("fn5")
+
+fnbtn5.addEventListener("click", function () {
+    console.clear();
+
+    (function() {
+        console.log("Canteen Application Initialized");
+    })();
+});

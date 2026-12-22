@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <title>Interactive-JS-Lab</title>
+        <script src="script.js" defer></script>
     </head>
     <body>
         <header>
@@ -36,8 +37,8 @@
                 <br>
                 <h4>Example</h4>
                 <pre>
-                    var canteenname = "Campus Canteen" ;  #used to function scoped declarations
-                    let CartItems = 5 ; # used to store temporary calculations and user inputs
+                    var canteenname = "RGUKT Canteen" ;  #used to function scoped declarations
+                    let quantity = 5 ; # used to store temporary calculations and user inputs
                     const gstRate = 5 ; #used to store fixed config values 
 
                 </pre>
@@ -60,7 +61,7 @@
                         console.log(canteenName);
                     }
                 </pre>
-                <button>Execute</button>
+                
 
                 <h3>Function Scope</h3>
                 <p>Variables declared using var, let or const inside a function are accessible
@@ -102,10 +103,21 @@
                         displayTotal();
                     }
                 </pre>
+                <button id="scopeBtn">Execute</button>
 
                 
 
             </section>
+
+            <section class="js-fns">
+                <h1>JavaScript Functions</h1>
+                <p>A function is a reusable block of code designed to perform a particular task.
+                Functions execute when they are called or invoked.</p>
+                
+
+
+            </section>
+            
         </main>
     </body>
 </html>
